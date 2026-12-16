@@ -131,7 +131,7 @@ export function Footer() {
               <div className="flex min-w-0 flex-col gap-1 text-sm sm:gap-2">
 
                 <a
-                  href="mailto:designer.rc@outlook.com"
+                  href="mailto:hello.cynthiaandraos@gmail.com"
                   className="flex min-h-11 min-w-0 items-center gap-3 rounded-md transition-colors hover:text-[#A13A4B] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#751728]"
                 >
                   <Mail
@@ -141,7 +141,7 @@ export function Footer() {
                   />
 
                   <span className="min-w-0 break-all">
-                    designer.rc@outlook.com
+                    hello.cynthiaandraos@gmail.com
                   </span>
                 </a>
 
@@ -165,11 +165,11 @@ export function Footer() {
               <div className="mt-6 flex items-center justify-center gap-3 sm:mt-7">
 
                 <motion.a
-                  href="https://www.instagram.com/rcd.esign/"
+                  href="https://www.instagram.com/hello.cynthiaandraos/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="RC Designer Instagram"
-                  title="Instagram - @rcd.esign"
+                  aria-label="Cynthia Andraos on Instagram"
+                  title="Instagram - @hello.cynthiaandraos"
                   whileTap={
                     reduceMotion
                       ? undefined
