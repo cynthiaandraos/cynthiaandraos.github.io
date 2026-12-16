@@ -23,7 +23,7 @@ export function Contact() {
   });
 
   const [recipient, setRecipient] = useState(
-    "designer.rc@outlook.com"
+    "hello.cynthiaandraos@gmail.com"
   );
 
   const handleChange = (
@@ -213,10 +213,10 @@ export function Contact() {
                   </p>
 
                   <a
-                    href="mailto:designer.rc@outlook.com"
+                    href="mailto:hello.cynthiaandraos@gmail.com"
                     className="break-all text-sm hover:text-[#F0C9CB] focus-visible:rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:text-lg"
                   >
-                    designer.rc@outlook.com
+                    hello.cynthiaandraos@gmail.com
                   </a>
                 </div>
               </motion.div>
@@ -335,10 +335,10 @@ export function Contact() {
 
               <div className="flex items-center justify-center gap-4">
                 <motion.a
-                  href="https://www.instagram.com/rcd.esign/"
+                  href="https://www.instagram.com/hello.cynthiaandraos/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="RC Designer Instagram"
+                  aria-label="Cynthia Andraos on Instagram"
                   whileHover={
                     reduceMotion
                       ? undefined
@@ -388,7 +388,7 @@ export function Contact() {
               className="mt-8 sm:mt-10"
             >
               <motion.a
-                href="mailto:designer.rc@outlook.com"
+                href="mailto:hello.cynthiaandraos@gmail.com"
                 whileHover={
                   reduceMotion
                     ? undefined
@@ -566,7 +566,7 @@ export function Contact() {
                   }
                   className="block min-h-12 w-full min-w-0 rounded-xl border border-white/25 bg-[#681523] px-4 py-3.5 text-base text-white focus:border-white focus:outline-none focus:ring-2 focus:ring-white/25 sm:px-5 sm:py-4"
                 >
-                  <option value="designer.rc@outlook.com">
+                  <option value="hello.cynthiaandraos@gmail.com">
                     Design Email
                   </option>
                   <option value="cynthiamelky49@gmail.com">
